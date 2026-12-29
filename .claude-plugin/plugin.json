@@ -1,0 +1,21 @@
+{
+  "name": "hr-recruiting-skills",
+  "description": "Hr and recruiting: job descriptions, resume screening, structured interviews, offer letters and onboarding plans. 16 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://asimcreative.github.io/hr-recruiting-skills/",
+  "repository": "https://github.com/asimcreative/hr-recruiting-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "hr",
+    "human-resources",
+    "recruiting"
+  ]
+}

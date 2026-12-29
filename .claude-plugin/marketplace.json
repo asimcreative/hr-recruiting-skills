@@ -1,0 +1,16 @@
+{
+  "name": "hr-recruiting-skills",
+  "description": "Hr and recruiting: job descriptions, resume screening, structured interviews, offer letters and onboarding plans. 16 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "hr-recruiting-skills",
+      "source": "./",
+      "description": "Hr and recruiting: job descriptions, resume screening, structured interviews, offer letters and onboarding plans. 16 skills.",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "hr-recruiting-skills",
+  "title": "HR and Recruiting Skills",
+  "headline": "hr and recruiting: job descriptions, resume screening, structured interviews, offer letters and onboarding plans",
+  "description": "Free HR and recruiting agent skills: job ads, interviews, onboarding",
+  "intro": "HR and Recruiting Skills is a free, open-source collection of 16 agent skills for HR and recruiting: writing job descriptions, screening resumes, structured interview questions, take-home tests, reference checks, offer letters, rejection emails, recruiting metrics and 30-60-90 day onboarding plans. Each skill is a SKILL.md file that teaches an AI agent the order of work, the traps and the fair hiring checks for one recruiting task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "audience": "For founders, hiring managers, recruiters and small HR teams who hire without a large talent function, and for anyone who wants an agent to help them hire on evidence rather than gut feeling. You get skills that agree what the role needs before the ad goes out, write ads that do not shut people out, screen and interview every candidate against the same written standard, run a debrief that ends in a recorded decision, make a clear offer, and plan the first 90 days. The skills draft and check; the user approves and sends every message, offer and decision.",
+  "notice": "These skills help with hiring process and writing. They are not legal advice. Employment, equality, pay transparency and data protection law differ by country and change over time; check official sources and confirm offers, contracts and legal questions with HR or an employment lawyer where you hire.",
+  "accent": "#1f4e5f",
+  "category": "productivity",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "hr",
+    "human-resources",
+    "recruiting",
+    "recruitment",
+    "hiring",
+    "talent-acquisition",
+    "job-description",
+    "interview-questions",
+    "structured-interviews",
+    "resume-screening",
+    "onboarding",
+    "people-analytics",
+    "diversity-and-inclusion",
+    "hr-tools",
+    "recruiter"
+  ],
+  "tryFirst": [
+    {
+      "problem": "We need to hire someone but nobody agrees what the role actually is.",
+      "skill": "role-intake-scorecard"
+    },
+    {
+      "problem": "Write a job description that the right people will actually apply to.",
+      "skill": "job-description-writer"
+    },
+    {
+      "problem": "I have 200 resumes and no fair way to shortlist them.",
+      "skill": "resume-screening-rubric"
+    },
+    {
+      "problem": "Every interviewer asks different questions and we argue in the debrief.",
+      "skill": "structured-interview-builder"
+    },
+    {
+      "problem": "How do I tell a candidate no after the final interview without sounding cold?",
+      "skill": "candidate-rejection-messages"
+    },
+    {
+      "problem": "Our new hire starts Monday and we have no onboarding plan.",
+      "skill": "onboarding-plan-builder"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is a structured interview?",
+      "a": "A structured interview asks every candidate the same job-related questions in the same order and scores each answer against written anchors for weak and strong answers. Research on hiring methods has found it predicts job performance better than an unstructured conversation, and it is easier to show it was fair."
+    },
+    {
+      "q": "What should a job description include?",
+      "a": "The title people search for, a short summary of the work, what the person will do, a short list of true requirements, pay, location and working pattern, and how the hiring process works. Leave out any requirement the process will never test."
+    },
+    {
+      "q": "What questions are illegal to ask in a job interview?",
+      "a": "In many countries you should not ask about age, marriage, pregnancy or children, religion, ethnicity or national origin, health or disability, and in a growing number of places salary history. The protected list and the rules differ by country and region, so check the law where you hire and keep every question tied to the job."
+    },
+    {
+      "q": "What is the difference between time to hire and time to fill?",
+      "a": "Time to hire counts the days from a candidate's first application or contact to the day they accept the offer. Time to fill usually starts earlier, when the role is approved or posted. Write down which start point your team uses and report the median."
+    },
+    {
+      "q": "What is the four-fifths rule in hiring?",
+      "a": "It is a rule of thumb in United States federal guidelines: if one group's selection rate at a stage is below 80% of the highest group's rate, that may indicate adverse impact worth reviewing. It is a screening check, small samples make it unreliable, and other countries use different tests."
+    },
+    {
+      "q": "How do you write a candidate rejection email?",
+      "a": "Say the decision in the first sentence, thank the person for the time they gave, and match the effort to the stage: one line after an application, a personal note after interviews. Give only reasons that are in the written decision record, and never anything about a protected trait."
+    }
+  ]
+}
