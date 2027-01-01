@@ -6,6 +6,8 @@
 
 **[Browse and search the skills on the website](https://asimcreative.github.io/hr-recruiting-skills/)**
 
+If these skills save you time, a ⭐ star on GitHub helps other people find them.
+
 > **Note:** These skills help with hiring process and writing. They are not legal advice. Employment, equality, pay transparency and data protection law differ by country and change over time; check official sources and confirm offers, contracts and legal questions with HR or an employment lawyer where you hire.
 
 ## Install
